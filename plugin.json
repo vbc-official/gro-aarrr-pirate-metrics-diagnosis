@@ -1,0 +1,17 @@
+{
+  "name": "gro-aarrr-pirate-metrics-diagnosis",
+  "displayName": "Diagnosing Full-Funnel Bottlenecks Using AARRR Pirate Metrics (Chẩn đoán điểm nghẽn toàn phễu tăng trưởng với mô hình AARRR)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/gro-aarrr-pirate-metrics-diagnosis",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Diagnosing Full-Funnel Bottlenecks Using AARRR Pirate Metrics | Chẩn đoán điểm nghẽn toàn phễu tăng trưởng với mô hình AARRR - Phát hiện nút thắt tăng trưởng xuyên suốt 5 giai đoạn",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply gro-aarrr-pirate-metrics-diagnosis (Chẩn đoán điểm nghẽn toàn phễu tăng trưởng với mô hình AARRR) to my current task",
+    "Validate inputs and checklist for gro-aarrr-pirate-metrics-diagnosis"
+  ]
+}
